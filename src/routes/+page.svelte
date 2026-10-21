@@ -8,12 +8,8 @@
 
 	let { data } = $props();
 
-	const preloadFont = [
-		"https://pudding.cool/assets/fonts/tiempos/TiemposTextWeb-Regular.woff2",
-		"https://pudding.cool/assets/fonts/tiempos/TiemposTextWeb-Bold.woff2",
-		"https://pudding.cool/assets/fonts/atlas/AtlasGrotesk-Regular-Web.woff2",
-		"https://pudding.cool/assets/fonts/atlas/AtlasGrotesk-Bold-Web.woff2"
-	];
+	// add urls of self-hosted woff2 fonts to preload them
+	const preloadFont = [];
 
 	const { title, description, url, keywords } = copy;
 	setContext("copy", copy);

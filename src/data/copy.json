@@ -1,23 +1,38 @@
 {
-	"meta": { "title": "Title TK", "description": "Description tk." },
-	"body": [
-		{
-			"section": "intro",
-			"content": [
-				{ "type": "h4", "value": "An h4 element with no attributes" },
-				{
-					"type": "text",
-					"value": "Some random text here, followed by an img tag."
-				},
-				{
-					"type": "img",
-					"value": { "src": "../assets/demo/test.jpg", "alt": "A cat" }
-				},
-				{
-					"type": "Test",
-					"value": { "label": "I’m a custom component!", "value": "50" }
-				}
-			]
-		}
-	]
+  "headline": "Milo’s headline",
+  "byline": "This is a byline",
+  "detention_scrolly": [
+    {
+      "start_time": "0",
+      "end_time": "2.3",
+      "text": "This is some text."
+    },
+    {
+      "start_time": "2.3",
+      "end_time": "4.7",
+      "text": "This is some text – and some more text.\r\n\r\n\r\nAnd some more text."
+    },
+    {
+      "start_time": "4.7",
+      "end_time": "20",
+      "text": "Final text!"
+    }
+  ],
+  "due_process_scrolly": [
+    {
+      "start_time": "0",
+      "end_time": "2.3",
+      "text": "This is some text."
+    },
+    {
+      "start_time": "2.3",
+      "end_time": "4.7",
+      "text": "This is some text – and some more text.\r\n\r\n\r\nAnd some more text."
+    },
+    {
+      "start_time": "4.7",
+      "end_time": "10",
+      "text": "Final text!"
+    }
+  ]
 }
