@@ -102,19 +102,23 @@ You never need to restart `npm run dev` for this. Afterwards GitHub Desktop will
 
 ### Step 6 — Add the video (MP4)
 
-The scrolly drives an MP4 that lives inside the project at `static/assets/explainer`. Put the video there and the site picks it up on its own — no command needed.
+The scrolly drives two MP4s that live inside the project at `static/assets/explainer`. Put the videos there and the site picks them up on its own — no command needed.
 
-1. Ask Alvin what the file must be called (for example `explainer.mp4`). The code looks for one exact name — lowercase, no spaces, ending in `.mp4`. Rename the file in Finder before moving it.
+1. Name the files exactly like this — lowercase, underscores, no spaces:
+   - `detention_scrolly.mp4`
+   - `due_process_scrolly.mp4`
+
+   The code looks for these exact names, so rename your files in Finder before moving them.
 2. Open the project folder in Finder: GitHub Desktop → **Repository → Show in Finder** (Windows: **Show in Explorer**).
 3. Open `static`, then `assets`, then `explainer`. If there's no `explainer` folder yet, make one inside `assets` (**File → New Folder**) and name it exactly `explainer`.
-4. Drag your MP4 into the `explainer` folder. Replace any file with the same name.
-5. Refresh the browser. If `npm run dev` is running, the new video plays.
-6. To send it to Alvin: in GitHub Desktop the file appears in the left column. Type a short note in the **Summary** box (e.g. *add explainer video*), click **Commit to main**, then **Push origin**.
+4. Drag both MP4s into the `explainer` folder. Replace any files with the same names.
+5. Refresh the browser. If `npm run dev` is running, the new videos play.
+6. To send them to Alvin: in GitHub Desktop the files appear in the left column. Type a short note in the **Summary** box (e.g. *add scrolly videos*), click **Commit to main**, then **Push origin**.
 
 Two things to watch:
 
-- GitHub refuses files over 100 MB and complains above 50 MB. If your MP4 is bigger, skip step 6 and send it to Alvin another way (Google Drive, AirDrop) — he'll handle it.
-- Video not showing? Check it's really at `static/assets/explainer` inside the project folder (not the Desktop, not `src`), and that the filename matches what Alvin gave you exactly.
+- GitHub refuses files over 100 MB and complains above 50 MB. If either MP4 is bigger, skip step 6 and send it to Alvin another way (Google Drive, AirDrop) — he'll handle it.
+- Video not showing? Check it's really at `static/assets/explainer` inside the project folder (not the Desktop, not `src`), and that the name is exactly `detention_scrolly.mp4` or `due_process_scrolly.mp4` — a capital letter, a space, or a `(1)` from a re-download will break it.
 
 ### If something goes wrong
 
