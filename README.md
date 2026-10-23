@@ -100,6 +100,22 @@ The words on the page live in a Google Doc, not in the code. `npm run gdoc` copi
 
 You never need to restart `npm run dev` for this. Afterwards GitHub Desktop will show a changed data file — ask Alvin whether he wants you to **Commit** and **Push** it.
 
+### Step 6 — Add the video (MP4)
+
+The scrolly drives an MP4 that lives inside the project at `static/assets/explainer`. Put the video there and the site picks it up on its own — no command needed.
+
+1. Ask Alvin what the file must be called (for example `explainer.mp4`). The code looks for one exact name — lowercase, no spaces, ending in `.mp4`. Rename the file in Finder before moving it.
+2. Open the project folder in Finder: GitHub Desktop → **Repository → Show in Finder** (Windows: **Show in Explorer**).
+3. Open `static`, then `assets`, then `explainer`. If there's no `explainer` folder yet, make one inside `assets` (**File → New Folder**) and name it exactly `explainer`.
+4. Drag your MP4 into the `explainer` folder. Replace any file with the same name.
+5. Refresh the browser. If `npm run dev` is running, the new video plays.
+6. To send it to Alvin: in GitHub Desktop the file appears in the left column. Type a short note in the **Summary** box (e.g. *add explainer video*), click **Commit to main**, then **Push origin**.
+
+Two things to watch:
+
+- GitHub refuses files over 100 MB and complains above 50 MB. If your MP4 is bigger, skip step 6 and send it to Alvin another way (Google Drive, AirDrop) — he'll handle it.
+- Video not showing? Check it's really at `static/assets/explainer` inside the project folder (not the Desktop, not `src`), and that the filename matches what Alvin gave you exactly.
+
 ### If something goes wrong
 
 | What you see | What it means | What to do |
