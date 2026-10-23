@@ -1,227 +1,131 @@
-# Svelte Starter
+## Getting started (no coding experience needed)
 
-A starter template to quickly scaffold a [SvelteKit](https://kit.svelte.dev/) project, designed around data-driven, visual stories.
+Setup takes about 20 minutes and you only do it once. After that, running the project is two short commands.
 
-### Notes
-* _Prettier Formatting: Disable any text editor Prettier extensions to take advantage of the built-in rules._
+### Before you start
 
-### Features
+Ask Alvin for:
 
-- [ArchieML](http://archieml.org/) for micro-CMS powered by Google Docs and Sheets
-- [Lucide Icons](https://lucide.dev/) for simple/easy svg icons
-- [Style Dictionary](https://amzn.github.io/style-dictionary/) for CSS/JS style parity
-- [Runed](https://runed.dev/docs) for svelte5 rune utilities
-- CSV, JSON, and SVG imports
-- SSR static-hosted builds by default
+- **An invitation to this GitHub repo.** It's private, so Alvin has to add your GitHub username as a collaborator. You'll get an email from GitHub — click **Accept invitation**. No GitHub account? Make a free one at [github.com](https://github.com) and send Alvin the username.
+- **Edit access to the Google Doc** that holds the story text (only if you'll be changing copy).
 
-## Quickstart
-#### From Scratch
-* Click the green `Use this template` button above.
+You'll install two free programs: **Node.js 24** (the engine that runs the project) and **GitHub Desktop** (downloads the code and keeps it up to date, so you never type git commands).
 
-#### Pre-existing Project
-* clone the repo
+You'll also use **Terminal**, already on your Mac (Applications → Utilities, or Cmd+Space and type *Terminal*). You type a command, press Return, and wait. Lines containing `WARN` or `deprecated` are fine; `ERR!` is the thing to read. *On Windows, use PowerShell instead; the commands are the same unless noted.*
 
-#### Installation
-* In your local repo run `pnpm install` or `npm install`
+### Step 1 — Install Node.js 24
 
-## Development
+You want version **24** (labeled **LTS** on the site), not the newer v26.
 
-```bash
-npm run dev
-```
+1. Go to [nodejs.org/en/download](https://nodejs.org/en/download).
+2. Make sure the **v24** button (labeled *LTS*) is selected, not v26 (*Latest Release*).
+3. Click **macOS Installer (.pkg)** (Windows: **Windows Installer (.msi)**).
+4. Open the downloaded file and click **Continue / Agree / Install** until it finishes. Your Mac will ask for your login password — that's normal.
+5. Check it worked. Open Terminal, type this, press Return:
 
-Change the script in `package.json` to `"dev": "svelte-kit dev --host"` to test on your local network on a different device.
+   ```bash
+   node -v
+   ```
 
-## Deploy
-Check out the `Makefile` for specific tasks.
+   You should see `v24.` followed by more numbers, like `v24.22.1`.
 
-### Staging (on Github)
-```bash
-npm run staging
-```
+- `command not found: node`? Quit Terminal completely (Cmd+Q), reopen it, try again.
+- Shows a version that doesn't start with `v24`? Another copy of Node is in the way — send Alvin a screenshot.
 
-### Manual
-```bash
-npm run build
-```
-This generates a directory called `build` with the statically rendered app.
+### Step 2 — Get the code onto your computer
 
-### Password-Protected
-To create a password-protected build:
+1. Download [GitHub Desktop](https://desktop.github.com), open it, and sign in with your GitHub account.
+2. **File → Clone Repository…** → click the **URL** tab.
+3. Paste this into the top box:
 
-Make sure you have a `.env` file in your root with a value of `PASSWORD=yourpassword` 
-```bash
-make protect
-```
+   ```
+   https://github.com/alvinschang/milo-scrolly-explainer.git
+   ```
 
-Then run `make github`.
+4. Under **Local Path**, click **Choose…** and pick where the project should live (Documents is fine). GitHub Desktop creates a folder named `milo-scrolly-explainer` inside it.
+5. Click **Clone**.
 
-## Style
+If it says **Repository not found**, you don't have access yet: accept the invitation email and check you're signed in to the right GitHub account.
 
-There are a few stylesheets included by default in `src/styles`. Refer to them in `app.css`, the place for applying global styles.
+To get Alvin's updates later: click **Fetch origin** at the top of GitHub Desktop, then **Pull origin** if it offers it.
 
-For variable parity in both CSS and JS, modify files in the `properties` folder using the [Style Dictionary](https://amzn.github.io/style-dictionary/) API.
+### Step 3 — Open Terminal inside the project and install
 
-Run `npm run style` to regenerate the style dictionary.
+Every command from here on must be typed from *inside* the project folder.
 
-#### Some css utility classes in reset.css
-* `.sr-only`: makes content invisible available for screen reader
-* `.text-outline`: adds a psuedo stroke to text element
+1. In GitHub Desktop: **Repository → Open in Terminal** (Windows: **Open in Command Prompt**). A Terminal window opens already inside the project folder.
+2. Check you're in the right place — type `ls` (Windows: `dir`) and press Return. You should see `package.json` in the list.
+3. Install the project's building blocks:
 
-### Custom Fonts
-For locally hosted fonts, simply add the font to the `static/assets` folder and include a reference in `src/styles/font.css`, making sure the url starts with `"assets/..."`.
+   ```bash
+   npm install
+   ```
 
-## Google Docs and Sheets
+   Text scrolls by for one to three minutes. `WARN` and `deprecated` lines are normal. You only do this once (again only if Alvin changes dependencies, or the site breaks after an update).
 
-* Create a Google Doc or Sheet
-* Click `Share` -> `Advanced` -> `Change...` -> `Anyone with this link`
-* In the address bar, grab the ID - eg. "...com/document/d/**1IiA5a5iCjbjOYvZVgPcjGzMy5PyfCzpPF-LnQdCdFI0**/edit"
-* paste in the ID above into `google.config.js`, and set the filepath to where you want the file saved
-* If you want to do a Google Sheet, be sure to include the `gid` value in the url as well
+*Another way into the folder:* open Terminal, type `cd ` (with a space), drag the `milo-scrolly-explainer` folder from Finder onto the Terminal window, press Return.
 
-Running `npm run gdoc` at any point (even in new tab while server is running) will fetch the latest from all Docs and Sheets.
+### Step 4 — Run the site
 
-## Structural Overview
+1. In the same Terminal window:
 
-### Pages
-The `src/routes` directory contains pages for your app. For a single-page app (most cases) you don't have to modify anything in here. `+page.svelte` represents the root page, think of it as the `index.html` file. It is prepopulated with a few things like metadata and font preloading. It also includes a reference to a blank slate component `src/components/Index.svelte`. This is the file you want to really start in for your app.
+   ```bash
+   npm run dev
+   ```
 
-### Embedding Data
-For smaller datasets, it is often great to embed the data into the HTML file. If you want to use data as-is, you can use normal import syntax (e.g., `import data from "$data/file.csv"`). If you are working with data but you want to preserve the original or clean/parse just what you need to use in the browser to optimize the front-end payload, you can load it via `+page.server.js`, do some work on it, and return just what you need. This is passed automatically to `+page.svelte` and accessible in any component with `getContext("data")`.
+2. After a few seconds it prints something like:
 
+   ```
+   ➜  Local:   http://localhost:5173/
+   ```
 
-## Pre-loaded helpers
+3. Cmd-click that link (or copy it into your browser). If the number after `localhost:` is different, use whatever it printed.
+4. **Leave this Terminal window open** — it's the engine running the site. The page refreshes itself when files change.
+5. To stop: click into that window and press **Ctrl+C** (Control, not Cmd).
 
-### Components
+### Step 5 — Pull the latest text from the Google Doc
 
-Located in `src/components`.
+The words on the page live in a Google Doc, not in the code. `npm run gdoc` copies the doc's current text into the project. The project already knows which doc to read (`google.config.js`) — you don't need to change anything.
 
-```js
-// Usage
-import Example from "$components/Example.svelte";
-```
-
-* `Index.svelte`: Blank slate component, the entry point for your app.
-* `Meta.svelte`: Page metadata and social share tags.
-
-### Helper Components
+1. Edit the Google Doc. Keep the structure: lines like `headline: Your text` and markers like `[+body]` / `[]` are signposts the code looks for. Change the words, not the labels.
+2. Open a second Terminal tab inside the project (click the `npm run dev` window and press **Cmd+T**, or use **Repository → Open in Terminal** again).
+3. In the new tab:
 
-Located in `src/components/helpers`.
-
-```js
-// Usage
-import Example from "$components/helpers/Example.svelte";
-```
+   ```bash
+   npm run gdoc
+   ```
 
-*Available*
-* `Scrolly.svelte`: Scrollytelling.
+4. It prints `fetching...` plus a long ID, then returns to the prompt. There is no "Done" message — quiet means it worked.
+5. Switch to the browser; the page updates on its own, or refresh it.
 
-*Need to migrate*
-* `ButtonSet.svelte`: Accessible button group inputs.
-* `Chunk.svelte`: Split text into smaller dom element chunks.
-* `Countdown.svelte`: Countdown timer text.
-* `DarkModeToggle.svelte`: A toggle button for dark mode.
-* `Figure.svelte`: A barebones chart figure component to handle slots.
-* `MotionToggle.svelte`: A toggle button to enable/disable front-end user motion preference.
-* `Range.svelte`: Customizable range slider.
-* `ShareLink.svelte`: Button to share link natively/copy to clipboard.
-* `SortTable.svelte`: Sortable semantic table with customizable props.
-* `Slider.svelte (and Slider.Slide.svelte)`: A slider widget, especially useful for swipe/slide stories.
-* `Tap.svelte`: Edge-of-screen tapping library, designed to integrate with slider.
-* `Tip.svelte`: Button that links to Strip payment link.
-* `Toggle.svelte`: Accessible toggle inputs.
-
-### Headless Components
-
-[bits UI](https://www.bits-ui.com/docs/introduction) comes pre-installed. It is recommended to use these for any UI components.
-
-### Layercake Chart Components
-
-Starter templates for various chart types to be used with [LayerCake](https://layercake.graphics/). Located in `src/components/layercake`.
-
-*Note:* You must install the module `layercake` first.
-
-```js
-// Usage
-import Example from "$components/layercake/Example.svelte";
-```
-
-### Actions
-
-Located in `src/actions`.
-
-```js
-// Usage
-import example from "$actions/action.js";
-```
-
-* `canTab.js`: enable/disable tabbing on child elements.
-* `checkOverlap.js`: Label overlapping detection. Loops through selection of nodes and adds a class to the ones that are overlapping. Once one is hidden it ignores it.
-* `focusTrap.js`: Enable a keyboard focus trap for modals and menus.
-* `keepWithinBox.js`: Offsets and element left/right to stay within parent.
-* `inView.js`: detect when an element enters or exits the viewport.
-* `resize.js`: detect when an element is resized.
-
-### Runes
-
-These are located in `src/runes`. You can put custom ones in `src/runes/misc.js` or create unique files for more complex ones.
-
-```js
-import { example } from "$runes/misc/misc.js";
-```
-
-* `useWindowDimensions`: returns an object `{ width, height }` of the viewport dimensions. It is debounced for performance.
-* `useClipboard`: copy content to clipboard.
-* `useFetcher`: load async data from endpoints (local or external).
-* `useWindowFocus`: determine if the window is in focus or not.
-
-For more preset runes, use [runed](https://runed.dev/docs) which is preloaded. 
-
-### Utils
-
-Located in `src/utils/`.
-
-```js
-// Usage
-import example from "$utils/example.js";
-```
-* `checkScrollDir.js`: Gets the user's scroll direction ("up" or "down")
-* `csvDownload.js`: Converts a flat array of data to CSV content ready to be used as an `href` value for download.
-* `generateId.js`: Generate an alphanumeric id.
-* `loadCsv.js`: Loads and parses a CSV file.
-* `loadImage.js`: Loads an image.
-* `loadJson.js`: Loads and parses a JSON file.
-* `loadPixels.js`: Loads the pixel data of an image via an offscreen canvas.
-* `localStorage.js`: Read and write to local storage.
-* `mapToArray.js`: Convenience function to convert a map to an array.
-* `move.js`: transform translate function shorthand.
-* `transformSvg.js`: Custom transition lets you apply an svg transform property with the in/out svelte transition. Parameters (with defaults):
-* `translate.js`: Convenience function for transform translate css.
-* `urlParams.js`: Get and set url parameters.
-
-## Tips
-
-### Image asset paths
-For `img` tags, use relative paths:
-
-```html
-<img src="assets/demo/test.jpg" />
-```
-
-or use `base` if on a sub route:
-
-```html
-<script>
-	import { base } from "$app/paths";
-</script>
-
-<img src="{base}/assets/demo/test.jpg"  />
-```
-
-For CSS background images, use absolute paths:
-
-```css
-background: url("/assets/demo/test.jpg");
-```
-
-View example code in the preloaded demo.
+You never need to restart `npm run dev` for this. Afterwards GitHub Desktop will show a changed data file — ask Alvin whether he wants you to **Commit** and **Push** it.
+
+### If something goes wrong
+
+| What you see | What it means | What to do |
+| --- | --- | --- |
+| `command not found: node` / `npm` | Terminal doesn't see Node yet | Quit Terminal (Cmd+Q), reopen, retry. Still failing? Redo Step 1. |
+| `node -v` shows `v22`, `v20`, `v26`… | A different Node is being used | Send Alvin a screenshot of `node -v`. |
+| `npm ERR! enoent … Could not read package.json` | You're not inside the project folder | Redo Step 3; `ls` should show `package.json`. |
+| `Cannot find module` | Building blocks missing or out of date | Run `npm install` again, then `npm run dev`. |
+| `Port 5173 is in use`, picks `5174` | The site is already running in another window | Use the link it printed, or Ctrl+C in the other window. |
+| Browser can't connect to `localhost` | The `npm run dev` window was closed | Redo Step 4. |
+| Page blank or garbled right after `npm run gdoc` | The Google Doc isn't shared *Anyone with the link can view*, so an error page got saved instead of your text | Tell Alvin to fix sharing. Undo: GitHub Desktop → right-click the changed data file → **Discard Changes**. |
+| `Repository not found` in GitHub Desktop | No access to the private repo yet | Accept the invite email; check the account you're signed in to. |
+
+Anything else: copy the last ~10 lines from Terminal (or screenshot them) and send them to Alvin.
+
+### Quick reference
+
+1. GitHub Desktop → **Fetch origin** / **Pull origin**.
+2. **Repository → Open in Terminal.**
+3. `npm run dev` → Cmd-click the `localhost` link.
+4. Edit the Google Doc → second tab (Cmd+T) → `npm run gdoc` → refresh.
+5. Finished: Ctrl+C in the `npm run dev` window.
+
+| Command | What it does | How often |
+| --- | --- | --- |
+| `npm install` | Downloads the project's building blocks | Once; again only after dependency changes |
+| `npm run dev` | Starts the site at `http://localhost:5173` | Every session |
+| `npm run gdoc` | Copies the latest Google Doc text into the project | Whenever the doc changes |
+| `Ctrl+C` | Stops what's running in that Terminal window | When you're done |
