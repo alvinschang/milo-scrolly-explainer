@@ -31,6 +31,7 @@
 		steps={copy.detention_scrolly}
 		src={asset("/assets/explainer/detention_scrolly.mp4")}
 		description="Describe what the detention video shows, for screen readers."
+		anchor={0.5}
 	/>
 
 	<div class="prose">
@@ -50,6 +51,7 @@
 		steps={copy.due_process_scrolly}
 		src={asset("/assets/explainer/due_process_scrolly.mp4")}
 		description="Describe what the due process video shows, for screen readers."
+		anchor={1}
 	/>
 
 	<div class="prose">

@@ -139,7 +139,7 @@
 		<Scrolly bind:value>
 			{#each steps as step, i}
 				{@const active = value === i}
-				<div class="step" class:active bind:this={stepNodes[i]}>
+				<div class="step {step.addclass}" class:active bind:this={stepNodes[i]}>
 					<div class="box">
 						{#each paragraphs(step.text) as line}
 							<p>{line}</p>
@@ -195,7 +195,8 @@
 		/* let scroll gestures and clicks fall through to the video underneath */
 		pointer-events: none;
 	}
-
+	.step.hide { opacity: 0; }
+	.step.title { font-size: 20px; }
 	.box {
 		pointer-events: auto;
 		width: 100%;
