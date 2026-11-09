@@ -14,8 +14,7 @@
 
 	<div class="prose">
 		<p>
-			Text before the first scrolly goes here. Add as many paragraphs, images,
-			or other components as you want.
+			this is a test
 		</p>
 		<p>
 			Text before the first scrolly goes here. Add as many paragraphs, images,
