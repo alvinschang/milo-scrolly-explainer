@@ -12,20 +12,6 @@
 		<p class="byline">{copy.byline}</p>
 	</header>
 
-	<div class="prose">
-		<p>
-			this is a test
-		</p>
-		<p>
-			Text before the first scrolly goes here. Add as many paragraphs, images,
-			or other components as you want.
-		</p>
-		<figure>
-			<img src={asset("/assets/demo/test.jpg")} alt="A placeholder" />
-			<figcaption>A caption for the image above.</figcaption>
-		</figure>
-	</div>
-
 	<VideoScrolly
 		steps={copy.detention_scrolly}
 		src={asset("/assets/explainer/detention_scrolly.mp4")}
@@ -33,47 +19,28 @@
 		anchor={0.5}
 	/>
 
-	<div class="prose">
-		<p>
-			Text between the two scrollies. Anything you put here scrolls normally
-			again, so it is a good place to break up the two sequences.
-		</p>
-		<p>Text after the second scrolly.</p>
-		<figure>
-			<img src={asset("/assets/demo/test.jpg")} alt="A placeholder" />
-			<figcaption>A caption for the image above.</figcaption>
-		</figure>
-		<p>Text after the second scrolly.</p>
-	</div>
-
 	<VideoScrolly
 		steps={copy.due_process_scrolly}
 		src={asset("/assets/explainer/due_process_scrolly.mp4")}
 		description="Describe what the due process video shows, for screen readers."
-		anchor={1}
+		anchor={0.5}
 	/>
 
-	<div class="prose">
-		<p>Text after the second scrolly.</p>
-		<p>Text after the second scrolly.</p>
-		<figure>
-			<img src={asset("/assets/demo/test.jpg")} alt="A placeholder" />
-			<figcaption>A caption for the image above.</figcaption>
-		</figure>
-		<p>Text after the second scrolly.</p>
-		<p>Text after the second scrolly.</p>
-	</div>
 </article>
 
 <style>
+	article {
+    font-family: Arial, Helvetica, sans-serif;
+	}
+
 	.prose {
 		max-width: 34rem;
 		margin: 0 auto;
-		padding: 4rem 1rem;
+		padding: 0rem 0rem;
 	}
 
 	.byline {
-		font-family: var(--font-sans);
+		font-family: Arial, Helvetica, sans-serif;
 		color: var(--color-fg-light);
 	}
 
@@ -82,9 +49,11 @@
 	}
 
 	figcaption {
-		font-family: var(--font-sans);
+		font-family: Arial, Helvetica, sans-serif;
 		font-size: var(--14px, 14px);
 		color: var(--color-fg-light);
 		margin-top: 0.5rem;
 	}
+
+	
 </style>

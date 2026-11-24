@@ -1,72 +1,99 @@
 {
-  "headline": "The Current State of Detention",
-  "byline": "Explaining Bond Hearings and How they have become impossible to navigate under the new Trump Administration",
+  "headline": "",
+  "byline": "",
   "detention_scrolly": [
     {
-      "start_time": "0",
-      "end_time": "3.02",
-      "addclass": "title",
-      "text": "Alejandro Rodriguez had lived in the US his whole life;"
-    },
-    {
-      "start_time": "3.02",
-      "end_time": "5.07",
+      "start_time": "00.00",
+      "end_time": "02.16",
       "addclass": "hide",
-      "text": "his parents were U.S. citizens and brought him from Mexico to America before he turned one year old."
+      "text": "title"
     },
     {
-      "start_time": "5.07",
-      "end_time": "11.03",
-      "text": "He worked in the LA area as a dental assistant to support his two kids."
+      "start_time": "02.16",
+      "end_time": "07.06",
+      "text": "Alejandro Rodriguez had lived in the US his whole life and then everything changed."
     },
     {
-      "start_time": "11.03",
-      "end_time": "18.00",
-      "text": "Rodriguez was 25 years old when he went to court in 2004 to address nonviolent misdemeanor charges he got in his youth. Rodriguez pleaded guilty."
+      "start_time": "07.06",
+      "end_time": "09.12",
+      "text": "In 1979, his U.S. citizen parents brought him from Mexico to America before he turned one year old."
     },
     {
-      "start_time": "18.00",
-      "end_time": "18.00",
+      "start_time": "09.12",
+      "end_time": "15.08",
+      "text": "In the early 2000s, he worked in the LA area as a dental assistant to support his two kids."
+    },
+    {
+      "start_time": "15.08",
+      "end_time": "16.20",
+      "text": "In 2004, when Rodriguez was 25 years old, he went to court to address nonviolent misdemeanor charges he got in his youth. Rodriguez pleaded guilty."
+    },
+    {
+      "start_time": "16.20",
+      "end_time": "21.22",
+      "addclass": "hide",
       "text": "Soon after, Immigrations and Customs Enforcement (ICE) then detained him for more than three years."
     },
     {
-      "start_time": "18.01",
-      "end_time": "18.08",
+      "start_time": "21.22",
+      "end_time": "30.02",
+      "addclass": "hide",
+      "text": "Soon after, Immigrations and Customs Enforcement (ICE) then detained him for more than three years."
+    },
+    {
+      "start_time": "30.02",
+      "end_time": "30.15",
       "text": "ICE argued that because he pleaded guilty, Rodriguez was now a convicted criminal and thus needed to be detained and deported."
     },
     {
-      "start_time": "18.10",
-      "end_time": "19.11",
+      "start_time": "30.15",
+      "end_time": "33.12",
+      "addclass": "hide",
+      "text": "ICE argued that because he pleaded guilty, Rodriguez was now a convicted criminal and thus needed to be detained and deported."
+    },
+    {
+      "start_time": "33.12",
+      "end_time": "34.12",
       "text": "Rodriguez argued this was unfair. He was a permanent resident with no history of fleeing from court."
     },
     {
-      "start_time": "19.11",
-      "end_time": "22.05",
+      "start_time": "34.12",
+      "end_time": "37.17",
       "text": "He repeatedly asked for a bond hearing, where a judge would look over his case to decide if he is eligible for conditional release to await his trial date from home instead of in a detention facility."
     },
     {
-      "start_time": "22.05",
-      "end_time": "24.05",
+      "start_time": "37.17",
+      "end_time": "40.15",
       "text": "ICE repeatedly denied Rodriguez bond hearings."
     },
     {
-      "start_time": "24.05",
-      "end_time": "25.08",
+      "start_time": "40.15",
+      "end_time": "41.18",
+      "addclass": "hide",
       "text": "His lawyer filed an emergency lawsuit, also known as Habeas Corpus, to challenge the legality of Rodriguez’ detention."
     },
     {
-      "start_time": "25.08",
-      "end_time": "27.07",
+      "start_time": "41.18",
+      "end_time": "44.14",
+      "addclass": "hide",
       "text": "The lawyer argued that the Immigration and Nationality Act (INA) outlines that if there is no evidence that the detainee would flee from their immigration court hearing, then they had the right to ask to be released, so they can continue their case from home instead of behind bars."
     },
     {
-      "start_time": "27.07",
-      "end_time": "27.10",
+      "start_time": "44.14",
+      "end_time": "47.04",
+      "addclass": "hide",
       "text": "After three years in detention without a hearing, Rodriguez was released on bond."
     },
     {
-      "start_time": "27.10",
-      "end_time": "28.01",
+      "start_time": "47.04",
+      "end_time": "49.19",
+      "addclass": "hide",
+      "text": "Rodriguez’ later went to court stating his detention was unconstitutional. His case eventually made it to a federal court in 2013, Rodriguez v. Robbins, where federal judges ruled it is illegal to hold someone in detention for more than six months without a bond hearing—but the ruling only applied to the LA area."
+    },
+    {
+      "start_time": "49.19",
+      "end_time": "51.01",
+      "addclass": "hide",
       "text": "Rodriguez’ later went to court stating his detention was unconstitutional. His case eventually made it to a federal court in 2013, Rodriguez v. Robbins, where federal judges ruled it is illegal to hold someone in detention for more than six months without a bond hearing—but the ruling only applied to the LA area."
     }
   ],
