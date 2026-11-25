@@ -5,9 +5,42 @@
 
 	const copy = getContext("copy");
 	let activeSection = $state("detention");
+	let sectionProgress = $state({
+		detention: 0,
+		"due-process": 0,
+		afterword: 0
+	});
+
+	const tocSections = [
+		{ id: "detention", label: "Detention" },
+		{ id: "due-process", label: "Due process" },
+		{ id: "afterword", label: "Afterword" }
+	];
 
 	onMount(() => {
 		const sections = document.querySelectorAll(".content-section");
+		let progressFrame;
+		const updateProgress = () => {
+			progressFrame = undefined;
+			const nextProgress = {};
+			for (const { id } of tocSections) {
+				const section = document.getElementById(id);
+				if (!section) continue;
+
+				const { top, height } = section.getBoundingClientRect();
+				nextProgress[id] = Math.min(
+					1,
+					Math.max(0, (window.innerHeight - top) / (height + window.innerHeight))
+				);
+			}
+			sectionProgress = nextProgress;
+		};
+		const scheduleProgressUpdate = () => {
+			if (progressFrame === undefined) {
+				progressFrame = requestAnimationFrame(updateProgress);
+			}
+		};
+
 		const observer = new IntersectionObserver(
 			(entries) => {
 				const visibleSection = entries.find((entry) => entry.isIntersecting);
@@ -17,7 +50,15 @@
 		);
 
 		sections.forEach((section) => observer.observe(section));
-		return () => observer.disconnect();
+		updateProgress();
+		window.addEventListener("scroll", scheduleProgressUpdate, { passive: true });
+		window.addEventListener("resize", scheduleProgressUpdate);
+		return () => {
+			observer.disconnect();
+			window.removeEventListener("scroll", scheduleProgressUpdate);
+			window.removeEventListener("resize", scheduleProgressUpdate);
+			if (progressFrame !== undefined) cancelAnimationFrame(progressFrame);
+		};
 	});
 </script>
 
@@ -27,18 +68,39 @@
 		<p class="byline">{copy.byline}</p>
 	</header>
 
-	<nav class="toc" aria-label="Table of contents">
-		<span
-			class="toc-icon"
-			class:due-process-active={activeSection === "due-process"}
-			aria-hidden="true"
-		>
-			☰
-		</span>
-		<div class="toc-links">
-			<a href="#detention">Detention</a>
-			<a href="#due-process">Due process</a>
-			<a href="#afterword">Afterword</a>
+	<nav
+		class="toc"
+		class:due-process-active={activeSection === "due-process"}
+		aria-label="Table of contents"
+	>
+		<div class="toc-items">
+			{#each tocSections as section}
+				<a
+					class="toc-item"
+					class:active={activeSection === section.id}
+					href="#{section.id}"
+					aria-current={activeSection === section.id ? "location" : undefined}
+					aria-label={`${section.label}, ${Math.round((sectionProgress[section.id] ?? 0) * 100)}% read`}
+				>
+					<span class="toc-dot" aria-hidden="true"></span>
+					<span
+						class="progress-track"
+						role="progressbar"
+						aria-label={`${section.label} reading progress`}
+						aria-valuemin="0"
+						aria-valuemax="100"
+						aria-valuenow={Math.round((sectionProgress[section.id] ?? 0) * 100)}
+					>
+						<span
+							class="progress-fill"
+							style={`height: ${(sectionProgress[section.id] ?? 0) * 100}%`}
+						></span>
+					</span>
+					<span class="toc-detail">
+						<span>{section.label}</span>
+					</span>
+				</a>
+			{/each}
 		</div>
 	</nav>
 
@@ -83,59 +145,109 @@ Private detention companies like Delaney Hall enter contracts with the Departmen
 	z-index: 20;
 }
 
-.toc-icon {
-	display: grid;
-	width: 3rem;
-	height: 3rem;
-	place-items: center;
-	border: 1px solid currentColor;
-	border-radius: 50%;
-	color: #F15A24;
-	font-size: 1.25rem;
-	cursor: default;
-}
-
-.toc-icon.due-process-active {
-	color: white;
-}
-
-.toc-links {
-	position: absolute;
-	top: 50%;
-	left: calc(100% + 0.75rem);
+.toc-items {
 	display: flex;
 	flex-direction: column;
-	gap: 0.75rem;
+	gap: 0;
+}
+
+.toc-item {
+	position: relative;
+	display: block;
+	width: 0.8rem;
+	height: 2.5rem;
+	color: #F15A24;
+	text-decoration-color: currentColor;
+}
+
+.toc-dot {
+	position: absolute;
+	top: 0.1rem;
+	left: 0;
+	width: 0.8rem;
+	height: 0.8rem;
+	border: 2px solid currentColor;
+	border-radius: 50%;
+	transition:
+		background-color 160ms ease,
+		transform 160ms ease;
+}
+
+.toc-detail {
+	position: absolute;
+	top: 0.1rem;
+	left: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: 0.25rem;
+	min-width: 9rem;
+	padding-left: 0.75rem;
 	white-space: nowrap;
 	opacity: 0;
 	visibility: hidden;
-	transform: translate(0.5rem, -50%);
+	transform: translate(0.35rem, 0);
 	transition:
 		opacity 160ms ease,
 		transform 160ms ease,
 		visibility 160ms;
 }
 
-.toc:hover .toc-links,
-.toc:focus-within .toc-links {
+.toc-item:hover .toc-detail,
+.toc-item:focus-visible .toc-detail {
 	opacity: 1;
 	visibility: visible;
-	transform: translate(0, -50%);
+	transform: translate(0, 0);
 }
 
-.toc a {
-	color: #F15A24;
-	text-decoration: underline;
-	text-decoration-color: #F15A24;
+.toc-item:hover .toc-dot,
+.toc-item:focus-visible .toc-dot,
+.toc-item.active .toc-dot {
+	background: currentColor;
+	transform: scale(1.15);
 }
 
-.toc a:focus-visible {
+.toc.due-process-active .toc-item {
+	color: white;
+}
+
+.toc-item.active .toc-detail {
+	font-weight: 700;
+}
+
+.progress-track {
+	position: absolute;
+	top: 1rem;
+	bottom: 0.1rem;
+	left: 0.35rem;
+	width: 3px;
+	overflow: hidden;
+	background: rgb(241 90 36 / 0.25);
+}
+
+.progress-fill {
+	display: block;
+	width: 100%;
+	background: #F15A24;
+	transition: height 100ms linear;
+}
+
+.toc.due-process-active .progress-track {
+	background: rgb(255 255 255 / 0.25);
+}
+
+.toc.due-process-active .progress-fill {
+	background: white;
+}
+
+.toc-item:focus-visible {
 	outline: 2px solid #F15A24;
 	outline-offset: 3px;
 }
 
 @media (prefers-reduced-motion: reduce) {
-	.toc-links {
+	.toc-dot,
+	.toc-detail,
+	.progress-fill {
 		transition: none;
 	}
 }
