@@ -135,6 +135,7 @@
 	}
 
 	$effect(() => stop);
+
 </script>
 
 <section class="video-scrolly" use:inView onenter={start} onexit={stop}>
