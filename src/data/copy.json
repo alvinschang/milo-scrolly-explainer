@@ -159,64 +159,176 @@
     },
     {
       "start_time": "6.04",
-      "end_time": "19.00",
+      "end_time": "14.10",
       "text": "A bond hearing is the only way to escape indefinite detention."
     },
     {
-      "start_time": "19.00",
-      "end_time": "21.02",
-      "text": "Bond hearings are not easy. In recent years, judges have been swamped by several habeas petitions and there are several cases of judges withholding bond without proper hearings.",
-      "Start_time": "20.00"
+      "start_time": "14.10",
+      "end_time": "19.03",
+      "text": "Bond hearings are not easy. In recent years, judges have been swamped by several habeas petitions and there are [several cases](https://documentedny.com/2026/09/25/immigration-judge-shana-chen-newark-bond-hearings/) of judges withholding bond without proper hearings.",
+      "Start_time": "16.15"
     },
     {
-      "start_time": "21.02",
-      "end_time": "23.00",
+      "start_time": "19.03",
+      "end_time": "23.02",
       "text": "Bond is usually very costly and forces families to quickly gather thousands of dollars to see their loved ones free."
     },
     {
-      "start_time": "23.00",
-      "end_time": "26.00",
-      "text": "In rare cases, like Rodriguez’, a person could be released on Personal Recognizance Bond which allows a detainee to be released without paying upfront."
+      "start_time": "23.02",
+      "end_time": "28.15",
+      "text": "In rare cases, like Rodriguez’, a person could be released on [Personal Recognizance Bond](https://lswjlaw.com/what-is-personal-recognizance-bond/) which allows a detainee to be released without paying upfront."
     },
     {
-      "start_time": "26.00",
+      "start_time": "28.15",
       "end_time": "30.08",
       "text": "It is only through all these steps that a person can finally be released from detention."
     },
     {
-      "start_time": "30.08",
-      "end_time": "35.11",
-      "text": "Over the past two decades courts have attempted to restrict noncitizens’ rights to due process, leaving many in indefinite detention as courts decide on the semantics of the Immigration and Nationality Act."
+      "start_time": "29.07",
+      "end_time": "35.22",
+      "addclass": "hide",
+      "text": "It is only through all these steps that a person can finally be released from detention."
     },
     {
-      "start_time": "35.11",
-      "end_time": "42.01",
-      "text": "In 2016, the Obama administration and the LA field office director for ICE, David Jennings, petitioned the Rodriguez v. Robbins’ ruling be revisited by the Supreme Court."
+      "start_time": "35.22",
+      "end_time": "40.13",
+      "text": "Over the past two decades courts have attempted to restrict noncitizens’ rights to due process, leaving many in indefinite detention as courts decide on the semantics of the [Immigration and Nationality Act](https://www.law.cornell.edu/uscode/text/8/1226)."
     },
     {
-      "start_time": "42.01",
-      "end_time": "48.07",
+      "start_time": "40.13",
+      "end_time": "43.01",
+      "text": "In 2016, the Obama administration and the LA field office director for ICE, David Jennings, [petitioned](https://cdn.sanity.io/files/pito4za5/production/4d82a6e0ac3db5b7894c16d117c5402800721554.pdf) the Rodriguez v. Robbins’ ruling be revisited by the Supreme Court."
+    },
+    {
+      "start_time": "43.01",
+      "end_time": "52.05",
       "text": "They argued that ICE has clear authority to detain “criminal and terrorist aliens” while their cases are processed and bond hearings are not guaranteed under the Immigration and Nationality Act."
     },
     {
-      "start_time": "48.07",
-      "end_time": "53.05",
-      "text": "The Supreme Court overruled Rodriguez v. Robbins in 2018 in Jennings v. Rodriguez, making bond hearings difficult to attain."
+      "start_time": "52.05",
+      "end_time": "53.20",
+      "text": "The Supreme Court overruled Rodriguez v. Robbins in 2018 in [Jennings v. Rodriguez](https://forumtogether.org/article/supreme-court-ruling-made-indefinite-immigrant-detention-the-law-of-the-land/), making bond hearings difficult to attain."
     },
     {
-      "start_time": "53.05",
-      "end_time": "59.05",
-      "text": "A week after Jennings v. Rodriguez the Supreme Court voided a Second Circuit court’s 2015 ruling that detainees with criminal convictions had a right to a bond hearing within six months of their detention."
+      "start_time": "53.20",
+      "end_time": "64.13",
+      "text": "A week after Jennings v. Rodriguez the Supreme Court [voided](https://myattorneyusa.com/immigration-blog/deportation-and-removal/immigration-detention/scotus-vacates-second-circuit-decision-mandating-bail-hearings-for-aliens-detained-under-236c/) a Second Circuit court’s [2015 ruling](https://law.justia.com/cases/federal/appellate-courts/ca2/14-2343/14-2343-2015-10-28.html) that detainees with criminal convictions had a right to a bond hearing within six months of their detention."
     },
     {
-      "start_time": "59.05",
-      "end_time": "64.10",
+      "start_time": "64.13",
+      "end_time": "65.00",
       "text": "Again in 2021, a First Circuit Court reversed a lower court’s decision, and ruled that it was not a constitutional violation to hold a noncitizen for six months without a bond hearing."
     },
     {
-      "start_time": "64.10",
+      "start_time": "65.00",
       "end_time": "73.01",
       "text": "Under the Fifth Amendment of the Constitution, no person regardless of citizenship, should be deprived of life, liberty, or property without due process of law. However, the state of detention has become more indiscriminate with no due process."
+    },
+    {
+      "start_time": "73.01",
+      "end_time": "78.13",
+      "text": "In September 2025, the Board of Immigration Appeals [essentially ruled](https://www.cliniclegal.org/resources/removal-proceedings/three-bia-decisions-severely-limit-bond-eligibility) that noncitizens with pending immigration cases were not eligible for bonds or bond hearings. Detention centers still hold [virtually every](https://www.nyclu.org/commentary/ice-is-refusing-to-release-people-who-pose-no-risk-were-fighting-back) arrestee who is eligible for release while their immigration cases proceed."
+    },
+    {
+      "start_time": "78.13",
+      "end_time": "81.05",
+      "addclass": "title",
+      "text": "These past two decades have left noncitizens vulnerable to the Trump administration’s immigration crackdown."
+    },
+    {
+      "start_time": "81.05",
+      "end_time": "83.21",
+      "addclass": "hide",
+      "text": "While release on bond was difficult to attain in the past, bonds are much [scarcer](https://deportationdata.org/analysis/immigration-enforcement-first-year.html) under the new Trump administration. The likelihood of a person without criminal convictions getting released went from 35% to 7% over the past two years."
+    },
+    {
+      "start_time": "83.21",
+      "end_time": "85.08",
+      "addclass": "hide",
+      "text": "While release on bond was difficult to attain in the past, bonds are much [scarcer](https://deportationdata.org/analysis/immigration-enforcement-first-year.html) under the new Trump administration. The likelihood of a person without criminal convictions getting released went from 35% to 7% over the past two years."
+    },
+    {
+      "start_time": "85.08",
+      "end_time": "87.16",
+      "text": "While release on bond was difficult to attain in the past, bonds are much [scarcer](https://deportationdata.org/analysis/immigration-enforcement-first-year.html) under the new Trump administration. The likelihood of a person without criminal convictions getting released went from 35% to 7% over the past two years."
+    },
+    {
+      "start_time": "87.16",
+      "end_time": "89.12",
+      "addclass": "title",
+      "text": "This leaves many individuals stuck in detention in unlivable conditions. The conditions in the New Jersey Detention Facility, Delaney Hall, are notoriously inhumane. [State officials](https://menendez.house.gov/media/press-releases/menendez-leads-nj-democratic-members-in-demanding-answers-and-accountability-for-inhumane-conditions-and-systemic-medical-neglect-at-delaney-hall) and [community members](https://www.change.org/p/restore-full-family-visitation-at-delaney-hall-now) have reported on the [abuse](https://www.youtube.com/watch?v=PPQpbkjWmOY) they witnessed in the facility."
+    },
+    {
+      "start_time": "89.12",
+      "end_time": "93.13",
+      "addclass": "title",
+      "text": "Last May, detainees organized a collective [hunger and labor strike](https://www.njaij.org/dh_hungerstrike)."
+    },
+    {
+      "start_time": "93.13",
+      "end_time": "104.06",
+      "addclass": "hide",
+      "text": "Their demands insisted on a meaningful review of immigration cases for those inside, an immediate meeting with New Jersey governor Mikie Sherrill to directly observe facility conditions, and the immediate release of vulnerable detainees, including the elderly, pregnant women, and the sick."
+    },
+    {
+      "start_time": "106.06",
+      "end_time": "109.07",
+      "addclass": "hide",
+      "text": "“We know that ICE agents have orders to arrest immigrants. In our cases, we had already been processed and were complying with legal requirements. There was no judge’s order for our detention or arrest, since we received a procedural benefit upon our entry, but the ICE officers did not take this into account, nor the fact that we had an immigration court date.”"
+    },
+    {
+      "start_time": "109.07",
+      "end_time": "114.05",
+      "addclass": "hide",
+      "text": "“We were taken at the entrances of our immigration court check-ins, at our jobs, taking our kids to school.”"
+    },
+    {
+      "start_time": "114.05",
+      "end_time": "118.15",
+      "addclass": "hide",
+      "text": "“Xxxxx has been living in the US for 34 years, this is her home, she has four US citizen children, and was also denied bond.”"
+    },
+    {
+      "start_time": "118.15",
+      "end_time": "125.11",
+      "addclass": "hide",
+      "text": "“Xxxx married to an American citizen, and has no charges. She has been detained and without a response for 5 months.”"
+    },
+    {
+      "start_time": "125.11",
+      "end_time": "130.12",
+      "addclass": "hide",
+      "text": "“We must add the following injustices and irregularities perpetrated by ICE and GEO: Food containing worms or a state of decay… Serious health issues: most people have a persistent flu with phlegm that won’t go away; many have conjunctivitis, urinary tract infections, fever, and coughs… Nurses refuse to treat you right away. They only prescribe Tylenol for all ailments. The nurses’ exact words: ‘we’re not a pharmacy”"
+    },
+    {
+      "start_time": "130.12",
+      "end_time": "136.07",
+      "addclass": "hide",
+      "text": "“Immigrants to this country have the right to await our pending immigration proceedings outside of prison”"
+    },
+    {
+      "start_time": "136.07",
+      "end_time": "140.09",
+      "addclass": "title",
+      "text": "The strike lasted for a month before detainees were forced to end it due to physical and emotional [repercussions](https://newjerseymonitor.com/2026/06/22/advocates-say-delaney-hall-detainees-have-ended-hunger-strike/) from the GEO Group and ICE."
+    },
+    {
+      "start_time": "140.09",
+      "end_time": "144.11",
+      "addclass": "hide",
+      "text": "The National Immigration Law Center said “The Trump administration is ensuring there is almost no way out of immigration detention other than death or deportation.”"
+    },
+    {
+      "start_time": "144.11",
+      "end_time": "150.22",
+      "addclass": "hide",
+      "text": "At least 26 people have died in ICE custody this year."
+    },
+    {
+      "start_time": "150.22",
+      "end_time": "152.00",
+      "addclass": "hide",
+      "text": "At least 26 people have died in ICE custody this year."
     }
   ]
 }

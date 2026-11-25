@@ -239,7 +239,7 @@
 		width: 100%;
 		max-width: 28rem;
 		padding: 1.5rem;
-		border-radius: var(--radius-md);
+		border-radius: 0;
 		background: var(--color-bg);
 		box-shadow: 0 2px 24px rgb(0 0 0 / 0.3);
 		opacity: 0.25;
