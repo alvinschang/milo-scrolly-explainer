@@ -59,7 +59,7 @@
     {
       "start_time": "34.12",
       "end_time": "37.17",
-      "text": "He repeatedly asked for a bond hearing, where a judge would look over his case to decide if he is eligible for conditional release to await his trial date from home instead of in a detention facility."
+      "text": "He repeatedly asked for a [bond hearing](https://www.church.law/what-is-a-bond-hearing/), where a judge would look over his case to decide if he is eligible for conditional release to await his trial date from home instead of in a detention facility."
     },
     {
       "start_time": "37.17",
@@ -68,39 +68,88 @@
     },
     {
       "start_time": "40.15",
-      "end_time": "41.18",
-      "addclass": "hide",
-      "text": "His lawyer filed an emergency lawsuit, also known as Habeas Corpus, to challenge the legality of Rodriguez’ detention."
+      "end_time": "42.22",
+      "addclass": "title",
+      "text": "His lawyer filed an emergency lawsuit, also known as [Habeas Corpus](https://projects.thecity.nyc/ice-street-arrests-investigation-racial-profiling/?_gl=1*1y09s3t*_ga*NzAyMTc4OTU1LjE3ODkzMDYyMDU.*_ga_G0ZNNV3GTX*czE3ODkzMDYyMDQkbzEkZzEkdDE3ODkzMDY3ODAkajIxJGwwJGgw), to challenge the legality of Rodriguez’ detention."
     },
     {
-      "start_time": "41.18",
+      "start_time": "42.22",
       "end_time": "44.14",
-      "addclass": "hide",
-      "text": "The lawyer argued that the Immigration and Nationality Act (INA) outlines that if there is no evidence that the detainee would flee from their immigration court hearing, then they had the right to ask to be released, so they can continue their case from home instead of behind bars."
+      "addclass": "title",
+      "text": "The lawyer argued that the [Immigration and Nationality Act](https://www.aila.org/library/think-immigration-understanding-1225-and-1226-and-their-impact-on-detention-and-bond) (INA) outlines that if there is no evidence that the detainee would flee from their immigration court hearing, then they had the right to ask to be released, so they can continue their case from home instead of behind bars."
     },
     {
       "start_time": "44.14",
       "end_time": "47.04",
-      "addclass": "hide",
+      "addclass": "title",
       "text": "After three years in detention without a hearing, Rodriguez was released on bond."
     },
     {
       "start_time": "47.04",
-      "end_time": "49.19",
-      "addclass": "hide",
-      "text": "Rodriguez’ later went to court stating his detention was unconstitutional. His case eventually made it to a federal court in 2013, Rodriguez v. Robbins, where federal judges ruled it is illegal to hold someone in detention for more than six months without a bond hearing—but the ruling only applied to the LA area."
+      "end_time": "51.19",
+      "addclass": "title",
+      "text": "Rodriguez’ later went to court stating his detention was unconstitutional. His case eventually made it to a federal court in 2013, [Rodriguez v. Robbins](https://www.aclutx.org/news/immigrants-held-indefinitely-without-hearing-another-court-says-no/), where federal judges ruled it is illegal to hold someone in detention for more than six months without a bond hearing—but the ruling only applied to the LA area."
     },
     {
-      "start_time": "49.19",
-      "end_time": "51.01",
+      "start_time": "51.19",
+      "end_time": "52.18",
+      "addclass": "title",
+      "text": "For the past two decades, ICE arrests [mainly consisted](https://deportationdata.org/analysis/immigration-enforcement-first-year.html) of taking someone convicted–usually concerning minor crimes unrelated to immigration– and then sending them to ICE detention."
+    },
+    {
+      "start_time": "52.18",
+      "end_time": "56.16",
+      "addclass": "title",
+      "text": "Now, [more and more](https://www.cbsnews.com/news/ice-arrests-record-high-july-new-data/) noncitizens without a criminal record are being arrested on the street and detained indefinitely."
+    },
+    {
+      "start_time": "56.16",
+      "end_time": "59.21",
+      "addclass": "title",
+      "text": "Unlike situations like Rodriguez’ case, street arrests unfold in minutes before the arrestee has any sense of what is happening or where they are being taken."
+    },
+    {
+      "start_time": "59.21",
+      "end_time": "61.23",
+      "addclass": "title",
+      "Text": "In 2026, ICE conducted [eleven times](https://www.naacpldf.org/tracking-ice-arrest-data/) as many street arrests of people without criminal convictions than in the final months of the Biden administration."
+    },
+    {
+      "start_time": "61.23",
+      "end_time": "66.11",
       "addclass": "hide",
-      "text": "Rodriguez’ later went to court stating his detention was unconstitutional. His case eventually made it to a federal court in 2013, Rodriguez v. Robbins, where federal judges ruled it is illegal to hold someone in detention for more than six months without a bond hearing—but the ruling only applied to the LA area."
+      "text": "In 2026, ICE conducted [eleven times](https://www.naacpldf.org/tracking-ice-arrest-data/) as many street arrests of people without criminal convictions than in the final months of the Biden administration."
+    },
+    {
+      "start_time": "66.11",
+      "end_time": "69.15",
+      "addclass": "hide",
+      "text": "“The detentions are happening in a flash - we’re talking, like 90 seconds from the time ICE shows up to that person being driven away.” said Gracie Willisa, a rapid response attorney at the National Immigration Project."
+    },
+    {
+      "start_time": "69.15",
+      "end_time": "70.05",
+      "addclass": "title",
+      "text": "The majority of street arrests [target](https://projects.thecity.nyc/ice-street-arrests-investigation-racial-profiling/?_gl=1*1y09s3t*_ga*NzAyMTc4OTU1LjE3ODkzMDYyMDU.*_ga_G0ZNNV3GTX*czE3ODkzMDYyMDQkbzEkZzEkdDE3ODkzMDY3ODAkajIxJGwwJGgw) immigrant neighborhoods and detain people because they “looked similar” to someone an agent had a warrant for."
+    },
+    {
+      "start_time": "70.05",
+      "end_time": "72.18",
+      "addclass": "title",
+      "text": "Detention centers are filled with [many](https://www.congress.gov/119/meeting/house/118692/documents/HMKP-119-JU00-20251118-SD001.pdf) people without convictions and courts under Trump's second administration have taken advantage of the INA’s murky interpretations to make indefinite detention inescapable."
+    },
+    {
+      "start_time": "72.18",
+      "end_time": "73.23",
+      "addclass": "hide",
+      "text": "Detention centers are filled with [many](https://www.congress.gov/119/meeting/house/118692/documents/HMKP-119-JU00-20251118-SD001.pdf) people without convictions and courts under Trump's second administration have taken advantage of the INA’s murky interpretations to make indefinite detention inescapable."
     }
   ],
   "due_process_scrolly": [
     {
       "start_time": "0",
       "end_time": "4.04",
+      "addclass": "title",
       "text": "This change in tactics did not happen overnight."
     },
     {

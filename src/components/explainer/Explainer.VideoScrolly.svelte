@@ -13,6 +13,29 @@
 	import inView from "$actions/inView.js";
 	import Scrolly from "$components/helpers/Scrolly.svelte";
 
+	function parseLinks(text) {
+    const parts = [];
+    const pattern = /\[([^\]]+)\]\(((?:https?:\/\/|mailto:)[^\s)]+)\)/g;
+    let lastIndex = 0;
+
+    for (const match of text.matchAll(pattern)) {
+        const index = match.index;
+
+        if (index > lastIndex) {
+            parts.push({ text: text.slice(lastIndex, index) });
+        }
+
+        parts.push({ text: match[1], href: match[2] });
+        lastIndex = index + match[0].length;
+    }
+
+    if (lastIndex < text.length) {
+        parts.push({ text: text.slice(lastIndex) });
+    }
+
+    return parts;
+}
+
 	let {
 		steps = [],
 		src,
@@ -142,7 +165,15 @@
 				<div class="step {step.addclass}" class:active bind:this={stepNodes[i]}>
 					<div class="box">
 						{#each paragraphs(step.text) as line}
-							<p>{line}</p>
+							<p>
+  							  {#each parseLinks(line) as part}
+      								{#if part.href}
+           								 <a href={part.href}>{part.text}</a>
+       								 {:else}
+           						 		{part.text}
+       						 		{/if}
+   						 		{/each}
+							</p>
 						{/each}
 					</div>
 				</div>
@@ -196,7 +227,13 @@
 		pointer-events: none;
 	}
 	.step.hide { opacity: 0; }
-	.step.title { font-size: 20px; }
+	.step.title .box {    
+		color: white; 
+		max-width: 28rem;
+    	padding: 1.5rem;
+    	border-radius: var(--radius-md);
+    	background: transparent;
+    	box-shadow: none; }
 	.box {
 		pointer-events: auto;
 		width: 100%;
@@ -208,9 +245,18 @@
 		opacity: 0.25;
 		transition: opacity calc(var(--1s) * 0.4);
 	}
+	.step.title .box a {
+    color: #F15A24;
+}
 
 	.step.active .box {
 		opacity: 1;
+	}
+
+	.box a,
+	.box a:visited {
+    color: #F15A24;
+	text-decoration-color: #F15A24;
 	}
 
 	.box p {
